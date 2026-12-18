@@ -1,4 +1,2 @@
-I build small tools for Linux and study web security.
-
-- [pkgwatch](https://github.com/necouncil/pkgwatch) checks local PKGBUILDs against upstream releases.
-- [NullPass](https://github.com/necouncil/nullpass) is a local password manager written in Python.
+- [pkgwatch](https://github.com/anarch10s/pkgwatch) checks Arch PKGBUILDs against GitHub and GitLab releases.
+- [NullPass](https://github.com/anarch10s/nullpass) is a local password manager written in Python.
