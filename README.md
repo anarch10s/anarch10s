@@ -1,3 +1,5 @@
 - [harshave](https://github.com/anarch10s/harshave) strips sensitive fields from HAR files before sharing.
+- [permcase](https://github.com/anarch10s/permcase) diffs authorization decisions from local test snapshots.
+- [headerdiff](https://github.com/anarch10s/headerdiff) compares saved HTTP response headers.
 - [pkgwatch](https://github.com/anarch10s/pkgwatch) checks Arch PKGBUILDs against GitHub and GitLab releases.
 - [NullPass](https://github.com/anarch10s/nullpass) is a local password manager written in Python.
