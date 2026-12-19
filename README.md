@@ -1,9 +1,6 @@
-## [RootShell](https://github.com/anarch10s/RootShell)
+Web security tooling and Linux.
 
-A detective game inside a missing friend's computer. [Play Harbor 1.0](https://root-shell.pages.dev/) · [Offline edition](https://github.com/anarch10s/RootShell/releases/latest)
-
-### Tools
-
-- [harshave](https://github.com/anarch10s/harshave): redact a HAR before sharing it.
-- [maskshot](https://github.com/anarch10s/maskshot): cover selected screenshot regions with solid pixels.
-- [zipgate](https://github.com/anarch10s/zipgate): check a static-site ZIP before deploying it.
+- [RootShell](https://github.com/anarch10s/RootShell) · a detective game told through a terminal. [Play in your browser.](https://root-shell.pages.dev/)
+- [harshave](https://github.com/anarch10s/harshave) · scrub saved HTTP traffic before sharing a HAR.
+- [cookieguard](https://github.com/anarch10s/cookieguard) · check cookie flags without printing cookie values.
+- [cachepolicy](https://github.com/anarch10s/cachepolicy) · lint cache directives for private routes from a local CSV.
