@@ -1,25 +1,11 @@
-# pkgwatch: an empty report was not a successful check
+# When an empty update report hides a failed lookup
 
-This is an engineering note about a bug in pkgwatch, not a bug bounty disclosure.
+An upstream timeout used to produce the same JSON and exit status as a clean check. A scheduled job could miss a failed lookup for days.
 
-pkgwatch compares a local Arch PKGBUILD with a release on GitHub or GitLab.
-The original checker skipped packages when the upstream request failed. With
-`--json`, a failed check and a successful check with no updates could both
-return an empty list and exit successfully.
-
-## Verify the fix
-
-The regression test creates two fake package files. The first lookup fails;
-the second returns a newer version. It runs without network access:
+Reproduce the partial failure in [pkgwatch](https://github.com/anarch10s/pkgwatch) with:
 
 ```sh
 go test ./cmd -run TestCheckKeepsResultsWhenOneUpstreamFails -v
 ```
 
-The test checks both outcomes: the update from the second package is retained,
-and the error from the first is returned. The command prints updates to stdout
-and sends errors to stderr. Exit status 1 tells scripts the report is incomplete
-without throwing away results they can still use.
-
-[Regression test](https://github.com/anarch10s/pkgwatch/blob/main/cmd/check_test.go)
-· [Checker](https://github.com/anarch10s/pkgwatch/blob/main/cmd/check.go)
+The [test](https://github.com/anarch10s/pkgwatch/blob/main/cmd/check_test.go) uses two synthetic packages. The first lookup fails. The second returns an update. The [checker](https://github.com/anarch10s/pkgwatch/blob/main/cmd/check.go) keeps the update on stdout, writes the error to stderr and exits 1. Check the exit status before accepting an empty report.

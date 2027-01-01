@@ -1,14 +1,13 @@
-Digital forensics specialist. I keep small Linux tools here.
+## DFIR
 
-**Digital forensics**
+[bootspan](https://github.com/anarch10s/bootspan) · Check a Linux journal export for wall-clock reversals within each boot.
 
-- [timefold](https://github.com/anarch10s/timefold): merge CSV timelines into UTC JSONL and trace each event back to its source row.
-- [treeledger](https://github.com/anarch10s/treeledger): compare two staging copies and tell content changes from timestamp changes.
+[emlindex](https://github.com/anarch10s/emlindex) · Find duplicate mail attachments by hashing their decoded bytes. Filenames stay out of the report by default.
 
-All examples are synthetic; no case data is included.
+[timefold](https://github.com/anarch10s/timefold) · Merge CSV timelines in UTC and trace each event back to its original row.
 
-**Earlier web security**
+[treeledger](https://github.com/anarch10s/treeledger) · Compare staging copies and distinguish content changes from timestamp changes.
 
-[harshave](https://github.com/anarch10s/harshave) · [headerdiff](https://github.com/anarch10s/headerdiff) · [permcase](https://github.com/anarch10s/permcase) · [cookieguard](https://github.com/anarch10s/cookieguard) · [cachepolicy](https://github.com/anarch10s/cachepolicy) · [disclosecheck](https://github.com/anarch10s/disclosecheck)
+## Sharing evidence
 
-[RootShell](https://github.com/anarch10s/RootShell) is a detective game told through a terminal. [Play in your browser](https://root-shell.pages.dev/).
+[harshave](https://github.com/anarch10s/harshave) redacts HAR exports. [maskshot](https://github.com/anarch10s/maskshot) covers selected screenshot regions with opaque pixels.
